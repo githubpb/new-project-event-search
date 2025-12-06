@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  app:
+    build: .
+    image: event-search-engine:latest
+    environment:
+      - TASK_ID=${TASK_ID}
+    command: ["./run_tests.sh", "${TASK_ID}"]
